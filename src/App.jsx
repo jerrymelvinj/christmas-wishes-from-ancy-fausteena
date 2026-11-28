@@ -28,7 +28,7 @@ const WISHES = [
     title: 'To your whole family',
     message:
       'May your home be filled with the soft glow of fairy lights, the smell of something sweet in the oven, and the sound of the people you love laughing together.',
-    signature: 'Ancy & Fausteena',
+    signature: 'Ancy Fausteena',
     icon: 'holly',
   },
   {
@@ -42,7 +42,7 @@ const WISHES = [
     title: 'Thank you for being you',
     message:
       'For every kind word, every shared meal and every memory we have made together — thank you. You make our Christmas brighter just by being in it.',
-    signature: 'always, A & F',
+    signature: 'always, Ancy',
     icon: 'star',
   },
 ]
@@ -52,7 +52,7 @@ const BLESSING = {
   message:
     'May the Child born in Bethlehem fill your home with His peace, your hearts with His joy, and every day of the New Year with His abundant blessings.',
   footer: 'Merry Christmas & Happy 2027',
-  signature: 'Ancy & Fausteena',
+  signature: 'Ancy Fausteena',
 }
 
 // Drop a soft instrumental MP3 at /public/music/christmas.mp3 (or paste a URL).

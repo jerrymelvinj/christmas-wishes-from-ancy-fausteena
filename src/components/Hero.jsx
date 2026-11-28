@@ -82,7 +82,7 @@ export default function Hero({ revealed }) {
         <motion.p variants={item} className="mt-3 font-hand text-[30px] leading-[1.05] text-pine">
           Warmest wishes from
           <br />
-          Ancy &amp; Fausteena
+          Ancy Fausteena
         </motion.p>
       </motion.div>
 

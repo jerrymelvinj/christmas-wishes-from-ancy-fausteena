@@ -1,4 +1,4 @@
-# Christmas Wishes from Ancy & Fausteena
+# Christmas Wishes from Ancy Fausteena
 
 A mobile-first digital Christmas card (React + Tailwind + Framer Motion).
 

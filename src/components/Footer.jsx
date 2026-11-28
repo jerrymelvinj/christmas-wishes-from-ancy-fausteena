@@ -22,7 +22,7 @@ export default function Footer({ onReplay }) {
           <span className="h-px w-10 bg-gold/70" />
         </div>
         <p className="font-hand text-[24px] text-gold-light">Love,</p>
-        <p className="font-hand text-[38px] leading-none text-cream">Ancy &amp; Fausteena</p>
+        <p className="font-hand text-[38px] leading-none text-cream">Ancy Fausteena</p>
 
         <button
           type="button"

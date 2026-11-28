@@ -100,7 +100,7 @@ export default function EntryGate({ onOpen, onDone }) {
         >
           <Holly size={54} />
           <p className="font-display text-[23px] font-bold uppercase leading-none tracking-wide text-crimson">Merry Christmas</p>
-          <p className="mt-1 font-hand text-[19px] text-pine">love, Ancy &amp; Fausteena</p>
+          <p className="mt-1 font-hand text-[19px] text-pine">love, Ancy Fausteena</p>
         </motion.div>
 
         {/* front pocket */}
@@ -152,7 +152,7 @@ export default function EntryGate({ onOpen, onDone }) {
             transition={{ duration: 0.35, ease: 'backIn' }}
           >
             <div className="absolute inset-[5px] rounded-full border border-dashed border-crimson-dark/40" />
-            <span className="font-display text-[20px] font-bold italic text-crimson-dark">A&amp;F</span>
+            <span className="font-display text-[20px] font-bold italic text-crimson-dark">AF</span>
           </motion.div>
         </div>
 
