@@ -16,7 +16,7 @@ import { GarlandDivider, TornEdge, C } from './components/Art'
 const FAMILY_PHOTOS = [
   { src: 'https://picsum.photos/seed/af-christmas-1/600/750', caption: 'Christmas morning chaos ♡', alt: 'Family on Christmas morning' },
   { src: 'https://picsum.photos/seed/af-christmas-2/600/750', caption: 'Cookie-baking day', alt: 'Baking cookies together' },
-  { src: 'https://picsum.photos/seed/af-christmas-3/600/750', caption: 'Our little tree', alt: 'Decorated Christmas tree' },
+  { src: 'https://picsum.photos/seed/af-christmas-3/600/750', caption: 'My little tree', alt: 'Decorated Christmas tree' },
   { src: 'https://picsum.photos/seed/af-christmas-4/600/750', caption: 'Sunday lunch, all of us', alt: 'Family lunch' },
   { src: 'https://picsum.photos/seed/af-christmas-5/600/750', caption: 'Wrapped up & cosy', alt: 'Cosy winter walk' },
   { src: 'https://picsum.photos/seed/af-christmas-6/600/750', caption: 'Laughing till it hurt', alt: 'Everyone laughing' },
@@ -34,14 +34,14 @@ const WISHES = [
   {
     title: 'A wish for the year ahead',
     message:
-      'We pray that the peace of that first Christmas night settles over your home — quiet hearts, good health, and gentle, happy days all through the New Year.',
+      'I pray that the peace of that first Christmas night settles over your home — quiet hearts, good health, and gentle, happy days all through the New Year.',
     signature: 'with love',
     icon: 'swirl',
   },
   {
     title: 'Thank you for being you',
     message:
-      'For every kind word, every shared meal and every memory we have made together — thank you. You make our Christmas brighter just by being in it.',
+      'For every kind word, every shared meal and every memory we have made together — thank you. You make my Christmas brighter just by being in it.',
     signature: 'always, Ancy',
     icon: 'star',
   },

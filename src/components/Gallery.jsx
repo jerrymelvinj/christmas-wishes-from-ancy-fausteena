@@ -178,7 +178,7 @@ export default function Gallery({ photos }) {
           viewport={{ once: true }}
           transition={{ duration: 0.8, delay: 0.1 }}
         >
-          Our Favorite
+          My Favorite
           <br />
           Moments
         </motion.h2>

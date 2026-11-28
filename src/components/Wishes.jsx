@@ -67,7 +67,7 @@ export default function Wishes({ wishes }) {
           viewport={{ once: true }}
           transition={{ duration: 0.7 }}
         >
-          from our home to yours
+          from my home to yours
         </motion.p>
         <motion.h2
           className="mt-1 font-display text-[40px] font-bold uppercase leading-[0.95] tracking-[0.04em] text-cream"
@@ -76,7 +76,7 @@ export default function Wishes({ wishes }) {
           viewport={{ once: true }}
           transition={{ duration: 0.8, delay: 0.1 }}
         >
-          Our Wishes
+          My Wishes
           <br />
           For You
         </motion.h2>
@@ -89,7 +89,7 @@ export default function Wishes({ wishes }) {
       </div>
 
       <p className="relative mt-14 text-center font-hand text-[22px] text-cream/80">
-        <span style={{ color: C.goldLight }}>✦</span> with all our hearts <span style={{ color: C.goldLight }}>✦</span>
+        <span style={{ color: C.goldLight }}>✦</span> with all my heart <span style={{ color: C.goldLight }}>✦</span>
       </p>
     </section>
   )

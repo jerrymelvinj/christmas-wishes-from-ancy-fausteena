@@ -81,7 +81,7 @@ export default function EntryGate({ onOpen, onDone }) {
       <SnowField />
 
       <motion.div animate={{ opacity: opening ? 0 : 1, y: opening ? -12 : 0 }} transition={{ duration: 0.4 }} className="relative z-10">
-        <p className="font-body text-[11px] uppercase tracking-[0.32em] text-gold-light/80">To our dearest family</p>
+        <p className="font-body text-[11px] uppercase tracking-[0.32em] text-gold-light/80">To a very dear family</p>
         <p className="mt-2 font-hand text-[28px] leading-tight text-cream">A little Christmas secret for you...</p>
       </motion.div>
 
