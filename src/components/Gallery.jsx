@@ -10,7 +10,7 @@ function PhotoImg({ photo, className = '' }) {
   return (
     <img
       src={photo.src}
-      alt={photo.alt || photo.caption}
+      alt={photo.alt || photo.caption || 'Family photo'}
       loading="lazy"
       draggable={false}
       onError={(e) => {
@@ -43,12 +43,16 @@ function Polaroid({ photo, index, progress, onOpen }) {
         type="button"
         onClick={() => onOpen(index)}
         className="block w-full bg-white p-2 pb-1 text-left shadow-[0_10px_22px_-6px_rgba(58,42,34,.45)] transition-transform duration-200 active:scale-[0.97]"
-        aria-label={`Open photo: ${photo.caption}`}
+        aria-label={`Open photo: ${photo.alt || photo.caption || 'family photo'}`}
       >
-        <div className="aspect-[4/5] overflow-hidden bg-cream-dark">
+        <div className="aspect-[3/4] overflow-hidden bg-cream-dark">
           <PhotoImg photo={photo} className="h-full w-full object-cover" />
         </div>
-        <p className="px-1 pb-2 pt-1.5 text-center font-hand text-[19px] leading-tight text-ink">{photo.caption}</p>
+        {photo.caption ? (
+          <p className="px-1 pb-2 pt-1.5 text-center font-hand text-[19px] leading-tight text-ink">{photo.caption}</p>
+        ) : (
+          <div className="h-9" aria-hidden />
+        )}
       </button>
     </motion.div>
   )
@@ -101,7 +105,7 @@ function Lightbox({ photos, index, onClose, onNav }) {
       onClick={onClose}
       role="dialog"
       aria-modal="true"
-      aria-label={photo.caption}
+      aria-label={photo.alt || photo.caption || 'Family photo'}
     >
       <AnimatePresence mode="wait" initial={false}>
         <motion.figure
@@ -120,8 +124,12 @@ function Lightbox({ photos, index, onClose, onNav }) {
             else if (info.offset.x > 60) onNav(-1)
           }}
         >
-          <PhotoImg photo={photo} className="max-h-[66svh] w-full object-cover" />
-          <figcaption className="py-2 text-center font-hand text-[26px] text-ink">{photo.caption}</figcaption>
+          <PhotoImg photo={photo} className="max-h-[70svh] w-full object-cover" />
+          {photo.caption ? (
+            <figcaption className="py-2 text-center font-hand text-[26px] text-ink">{photo.caption}</figcaption>
+          ) : (
+            <div className="h-8" aria-hidden />
+          )}
         </motion.figure>
       </AnimatePresence>
 

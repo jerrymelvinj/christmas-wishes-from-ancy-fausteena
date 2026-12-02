@@ -12,14 +12,13 @@ import { GarlandDivider, TornEdge, C } from './components/Art'
    ✏️  EDIT ME — swap in your own photos & captions here.
    Put image files in /public/photos and use '/photos/name.jpg',
    or paste any full image URL. Any count works (pairs per string).
+   caption is optional — leave it '' for a blank polaroid strip.
    ============================================================ */
 const FAMILY_PHOTOS = [
-  { src: 'https://picsum.photos/seed/af-christmas-1/600/750', caption: 'Christmas morning chaos ♡', alt: 'Family on Christmas morning' },
-  { src: 'https://picsum.photos/seed/af-christmas-2/600/750', caption: 'Cookie-baking day', alt: 'Baking cookies together' },
-  { src: 'https://picsum.photos/seed/af-christmas-3/600/750', caption: 'My little tree', alt: 'Decorated Christmas tree' },
-  { src: 'https://picsum.photos/seed/af-christmas-4/600/750', caption: 'Sunday lunch, all of us', alt: 'Family lunch' },
-  { src: 'https://picsum.photos/seed/af-christmas-5/600/750', caption: 'Wrapped up & cosy', alt: 'Cosy winter walk' },
-  { src: 'https://picsum.photos/seed/af-christmas-6/600/750', caption: 'Laughing till it hurt', alt: 'Everyone laughing' },
+  { src: '/photos/family-1.webp', caption: '', alt: 'Christmas portrait by the tree' },
+  { src: '/photos/family-2.webp', caption: '', alt: 'Family portrait by the Christmas tree' },
+  { src: '/photos/family-3.webp', caption: '', alt: 'Sharing a bite of Christmas cake' },
+  { src: '/photos/family-4.webp', caption: '', alt: 'Sharing Christmas cake together by the tree' },
 ]
 
 // Heartfelt note cards. icon: 'holly' | 'star' | 'swirl' | 'finial' | 'banded' | 'dots'
