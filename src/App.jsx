@@ -15,10 +15,10 @@ import { GarlandDivider, TornEdge, C } from './components/Art'
    caption is optional — leave it '' for a blank polaroid strip.
    ============================================================ */
 const FAMILY_PHOTOS = [
-  { src: '/photos/family-1.webp', caption: '', alt: 'Christmas portrait by the tree' },
-  { src: '/photos/family-2.webp', caption: '', alt: 'Family portrait by the Christmas tree' },
-  { src: '/photos/family-3.webp', caption: '', alt: 'Sharing a bite of Christmas cake' },
-  { src: '/photos/family-4.webp', caption: '', alt: 'Sharing Christmas cake together by the tree' },
+  { src: '/photos/family-1.jpg', caption: '', alt: 'Christmas portrait by the tree' },
+  { src: '/photos/family-2.jpg', caption: '', alt: 'Family portrait by the Christmas tree' },
+  { src: '/photos/family-3.jpg', caption: '', alt: 'Sharing a bite of Christmas cake' },
+  { src: '/photos/family-4.jpg', caption: '', alt: 'Sharing Christmas cake together by the tree' },
 ]
 
 // Heartfelt note cards. icon: 'holly' | 'star' | 'swirl' | 'finial' | 'banded' | 'dots'
